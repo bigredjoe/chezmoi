@@ -15,6 +15,13 @@ packages:
         - "openssl"
         - "tuicr"
         - "python"
+        - "neovim"
+        - "ripgrep"
+        - "fd"
+        - "fzf"
+        - "lazygit"
+        - "tree-sitter-cli"
+        - "go"
       casks:
         - "angry-ip-scanner"
         - "localsend"

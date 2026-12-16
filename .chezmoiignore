@@ -30,3 +30,7 @@ LICENSE
 # Common system files
 .DS_Store
 ._*
+
+# Neovim/LazyVim state that lazy.nvim rewrites on every update
+.config/nvim/lazy-lock.json
+.config/nvim/lazyvim.json
