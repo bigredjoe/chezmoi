@@ -32,6 +32,7 @@ require("lazy").setup({
     { import = "lazyvim.plugins.extras.lang.go" },
     -- Editing
     { import = "lazyvim.plugins.extras.coding.mini-surround" },
+    { import = "lazyvim.plugins.extras.editor.fzf" }, -- fzf-lua picker (real fzf)
 
     -- Personal plugins and overrides (lua/plugins/*.lua)
     { import = "plugins" },
